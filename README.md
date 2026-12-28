@@ -47,11 +47,8 @@ streamlit run app.py
 ```
 Alternatif olarak `Market_Sepeti_Birliktelik_Analizi.ipynb` dosyasını doğrudan **Jupyter Notebook** veya **Google Colab** üzerinde çalıştırabilirsiniz.
 
-### Proje Ekibi
+### Geliştirici
 - Volkan Yiğit
-- Gani Özdemir
-- Sinan Sukan
-- İsmail Saba
 
 ---
 
@@ -94,8 +91,5 @@ streamlit run app.py
 ```
 Alternatively, open `Market_Sepeti_Birliktelik_Analizi.ipynb` directly in **Jupyter Notebook** or **Google Colab**.
 
-### Team
+### Developer
 - Volkan Yiğit
-- Gani Özdemir
-- Sinan Sukan
-- İsmail Saba
