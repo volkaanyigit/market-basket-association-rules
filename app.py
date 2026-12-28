@@ -269,7 +269,7 @@ tum_urunler = sorted(df.columns.tolist(), key=lambda u: TR_AD.get(u, u))
 
 # --- Üst Başlık ---
 st.title("🛒 Market Sepeti Analizi")
-st.caption("YBS4015 Yapay Zekâ Dönem Projesi · 7.501 müşteri sepetinden Apriori & FP-Growth ile birliktelik keşfi")
+st.caption("7.501 müşteri sepetinden Apriori & FP-Growth ile birliktelik kuralları keşfi")
 
 # --- 3 Temiz Sekme ---
 tab1, tab2, tab3 = st.tabs([
