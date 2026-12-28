@@ -35,7 +35,6 @@ Bu projede, Kaggle *Market Basket Optimisation* veri setindeki **7.501 müşteri
 - `Market_Basket_Optimisation.csv` — 7.501 müşteri sepetini içeren veri seti
 - `app.py` — 119 ürün için Türkçe etkileşimli Streamlit ürün öneri ve analiz arayüzü
 - `baslat.bat` — Windows için tek tıkla web uygulamasını başlatma betiği
-- `YBS4015_Market_Sepeti_Proje_Raporu_Guncel.pdf` — DEÜ YBS yazım kılavuzuna uygun proje raporu
 - `requirements.txt` — Gerekli Python kütüphaneleri
 
 ### Kurulum ve Çalıştırma
@@ -83,7 +82,6 @@ This project applies unsupervised **association rule mining** to the Kaggle *Mar
 - `Market_Basket_Optimisation.csv` — Transaction dataset (7,501 baskets)
 - `app.py` — Interactive Streamlit web app for live basket recommendations and algorithm comparison
 - `baslat.bat` — One-click Windows launcher for the Streamlit app
-- `YBS4015_Market_Sepeti_Proje_Raporu_Guncel.pdf` — Academic project report (Turkish)
 - `requirements.txt` — Python dependencies
 
 ### Installation & Usage
