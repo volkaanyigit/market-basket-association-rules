@@ -11,9 +11,6 @@
 ## 🇹🇷 Türkçe
 
 ### Proje Hakkında
-**Dokuz Eylül Üniversitesi – Yönetim Bilişim Sistemleri Bölümü** · **YBS4015 Yapay Zekâ Dönem Projesi**  
-**Öğretim Üyesi:** Doç. Dr. Kutan Koruyan
-
 Bu projede, Kaggle *Market Basket Optimisation* veri setindeki **7.501 müşteri sepeti** ve **119 benzersiz ürün** üzerinde denetimsiz öğrenme yöntemlerinden **birliktelik kuralları (association rules)** analizi gerçekleştirilmiştir. Çalışma kapsamında:
 - **Apriori** ve **FP-Growth** algoritmaları 6 farklı destek eşiğinde doğruluk ve hız açısından karşılaştırılmış,
 - Destek eşiği duyarlılık analizi (`%5,0 → %0,5`) ve popüler ürün yanlılığı (*maden suyu güven tuzağı*) incelenmiş,
@@ -55,9 +52,6 @@ Alternatif olarak `Market_Sepeti_Birliktelik_Analizi.ipynb` dosyasını doğruda
 ## 🇬🇧 English
 
 ### About the Project
-**Dokuz Eylül University – Department of Management Information Systems** · **YBS4015 Artificial Intelligence Term Project**  
-**Instructor:** Assoc. Prof. Dr. Kutan Koruyan
-
 This project applies unsupervised **association rule mining** to the Kaggle *Market Basket Optimisation* dataset (**7,501 customer transactions** and **119 unique products**). Key components of the study include:
 - Comparing **Apriori** and **FP-Growth** across 6 support thresholds for exact result equivalence and runtime scalability,
 - Conducting support-threshold sensitivity analysis (`5.0% → 0.5%`) and illustrating popularity bias (*the mineral water confidence trap*),
